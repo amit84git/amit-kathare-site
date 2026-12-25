@@ -1,547 +1,438 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Amit K Kathare — Engineering Lead, Enterprise Cloud &amp; Platform Architecture</title>
-<meta name="description" content="Amit K Kathare — Senior technology and engineering leader in enterprise platform engineering, cloud modernization, and GenAI innovation.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --ink:#0E1420;
-    --ink-soft:#171B22;
-    --paper:#EDEEEB;
-    --paper-raised:#F6F6F3;
-    --steel:#3E5C76;
-    --steel-soft:#c7d3dd;
-    --gold:#B98A2E;
-    --muted:#5B6472;
-    --muted-on-ink:#93A0B4;
-    --max:1120px;
-  }
-
-  *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  body{
-    margin:0;
-    background:var(--paper);
-    color:var(--ink-soft);
-    font-family:'Inter', sans-serif;
-    font-size:16px;
-    line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-  }
-  h1,h2,h3,.serif{
-    font-family:'Fraunces', serif;
-    font-weight:600;
-    color:inherit;
-    margin:0;
-  }
-  a{color:inherit;}
-  .wrap{max-width:var(--max); margin:0 auto; padding:0 32px;}
-
-  @media (prefers-reduced-motion: no-preference){
-    .reveal{
-      opacity:0;
-      transform:translateY(14px);
-      animation:riseIn 0.9s cubic-bezier(.2,.7,.2,1) forwards;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amit K Kathare | Principal Cloud, Platform & AI Solutions Architect</title>
+  <meta name="description" content="Consulting in AWS and Azure architecture, cloud transformation, platform engineering, DevSecOps, FinOps, GenAI, RAG and agentic AI solutions.">
+  <meta name="author" content="Amit K Kathare">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://gleambyaa.in/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Amit K Kathare — Cloud, Platform & AI Architecture">
+  <meta property="og:description" content="Practical enterprise architecture consulting for cloud transformation, platform engineering and production-ready AI.">
+  <meta property="og:url" content="https://gleambyaa.in/">
+  <meta property="og:image" content="https://gleambyaa.in/photo.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #101722;
+      --navy-2: #182230;
+      --blue: #315f85;
+      --blue-light: #dce8f0;
+      --gold: #c7a36a;
+      --paper: #f3f3ef;
+      --white: #fff;
+      --ink: #1b222d;
+      --muted: #647080;
+      --line: #dfe2dc;
+      --max: 1180px;
     }
-    @keyframes riseIn{ to{opacity:1; transform:translateY(0);} }
-  }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: "DM Sans", sans-serif; line-height: 1.65; }
+    a { color: inherit; }
+    img { max-width: 100%; display: block; }
+    h1, h2, h3 { font-family: "Manrope", sans-serif; line-height: 1.12; margin: 0; }
+    h2 { font-size: clamp(30px, 4vw, 44px); letter-spacing: -0.03em; }
+    h3 { font-size: 20px; }
+    p { margin: 0; }
+    .container { max-width: var(--max); margin: 0 auto; padding-inline: 28px; }
+    .eyebrow { color: var(--gold); font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+    .section { padding: 92px 0; }
+    .section.alt { background: var(--white); border-block: 1px solid var(--line); }
+    .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 42px; }
+    .section-heading p { max-width: 520px; color: var(--muted); }
 
-  /* ---------- HERO ---------- */
-  .hero{
-    background:var(--ink);
-    color:var(--paper-raised);
-    display:grid;
-    grid-template-columns:1.5fr 1fr;
-    min-height:100vh;
-    align-items:stretch;
-  }
-  .hero-text{
-    padding:64px 56px;
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-    gap:22px;
-  }
-  .hero-eyebrow{
-    font-size:15px;
-    color:var(--gold);
-    font-weight:500;
-    letter-spacing:0.01em;
-  }
-  .hero h1{
-    font-size:clamp(40px, 5.4vw, 68px);
-    line-height:1.03;
-    letter-spacing:-0.01em;
-  }
-  .hero-role{
-    font-size:19px;
-    color:var(--muted-on-ink);
-    max-width:46ch;
-    font-weight:500;
-  }
-  .hero-summary{
-    max-width:52ch;
-    color:#C7CDD8;
-    font-size:16px;
-  }
-  .hero-links{
-    display:flex;
-    flex-wrap:wrap;
-    gap:10px 26px;
-    margin-top:6px;
-    font-size:15px;
-  }
-  .hero-links a{
-    text-decoration:none;
-    border-bottom:1px solid transparent;
-    padding-bottom:2px;
-    transition:border-color .2s ease;
-  }
-  .hero-links a:hover, .hero-links a:focus-visible{
-    border-color:var(--gold);
-  }
-  .hero-photo{
-    position:relative;
-    overflow:hidden;
-    background:var(--ink);
-  }
-  .hero-photo img{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-    object-position:center top;
-    filter:grayscale(18%) contrast(1.03);
-  }
-  .hero-photo::after{
-    content:"";
-    position:absolute;
-    inset:0;
-    background:linear-gradient(180deg, rgba(14,20,32,0) 55%, rgba(14,20,32,0.55) 100%),
-               linear-gradient(90deg, rgba(14,20,32,0.35) 0%, rgba(14,20,32,0) 18%);
-  }
+    .nav-wrap { position: sticky; top: 0; z-index: 50; background: rgba(16,23,34,.96); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,.09); }
+    nav { height: 70px; display: flex; align-items: center; justify-content: space-between; }
+    .brand { color: var(--white); text-decoration: none; font-family: "Manrope", sans-serif; font-weight: 700; letter-spacing: -.02em; }
+    .nav-links { display: flex; align-items: center; gap: 20px; }
+    .nav-links a { color: #d8dee7; text-decoration: none; font-size: 14px; }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-toggle { display: none; border: 0; background: none; color: white; font-size: 26px; }
 
-  @media (max-width:860px){
-    .hero{grid-template-columns:1fr; min-height:auto;}
-    .hero-photo{height:52vh; order:-1;}
-    .hero-text{padding:44px 24px 48px;}
-  }
+    .hero { background: var(--navy); color: var(--white); overflow: hidden; }
+    .hero-grid { min-height: 640px; display: grid; grid-template-columns: 1.35fr .65fr; align-items: stretch; }
+    .hero-copy { display: flex; flex-direction: column; justify-content: center; padding: 72px 62px 72px 28px; }
+    .hero h1 { max-width: 760px; margin: 16px 0 22px; font-size: clamp(44px, 6vw, 74px); letter-spacing: -.055em; }
+    .hero-lede { max-width: 650px; color: #c9d1dc; font-size: 19px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 18px; border: 1px solid transparent; border-radius: 4px; text-decoration: none; font-weight: 700; font-size: 15px; }
+    .button.primary { background: var(--gold); color: var(--navy); }
+    .button.secondary { border-color: #697487; color: var(--white); }
+    .hero-photo { position: relative; min-height: 640px; }
+    .hero-photo img { height: 100%; width: 100%; object-fit: cover; object-position: center 22%; filter: saturate(.82) contrast(1.05); }
+    .hero-photo:after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(16,23,34,.22), transparent 35%), linear-gradient(0deg, rgba(16,23,34,.28), transparent 30%); }
+    .keywords { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 30px; }
+    .keywords span { border: 1px solid #3a4657; color: #b8c2d0; border-radius: 999px; padding: 5px 10px; font-size: 12px; }
 
-  /* ---------- STAT STRIP ---------- */
-  .stats{
-    background:var(--paper-raised);
-    border-bottom:1px solid #DEDFDA;
-  }
-  .stats-grid{
-    display:grid;
-    grid-template-columns:repeat(4, 1fr);
-    gap:0;
-  }
-  .stat{
-    padding:40px 24px;
-    text-align:left;
-    border-left:1px solid #DEDFDA;
-  }
-  .stat:first-child{border-left:none;}
-  .stat .num{
-    font-size:clamp(28px,3.4vw,40px);
-    color:var(--ink);
-  }
-  .stat .label{
-    margin-top:6px;
-    font-size:14.5px;
-    color:var(--muted);
-    max-width:24ch;
-  }
-  @media (max-width:760px){
-    .stats-grid{grid-template-columns:1fr 1fr;}
-    .stat{border-left:none; border-top:1px solid #DEDFDA;}
-    .stat:nth-child(1),.stat:nth-child(2){border-top:none;}
-  }
+    .credibility { background: var(--white); border-bottom: 1px solid var(--line); }
+    .cred-grid { display: grid; grid-template-columns: repeat(4,1fr); }
+    .cred { padding: 28px 24px; border-left: 1px solid var(--line); }
+    .cred:first-child { border-left: 0; }
+    .cred strong { display: block; color: var(--navy); font-family: "Manrope", sans-serif; font-size: 21px; }
+    .cred span { color: var(--muted); font-size: 13px; }
 
-  /* ---------- SECTION SHELL ---------- */
-  section{padding:88px 0;}
-  .section-head{
-    display:flex;
-    align-items:baseline;
-    justify-content:space-between;
-    gap:24px;
-    margin-bottom:40px;
-    border-bottom:1px solid #D9DAD4;
-    padding-bottom:18px;
-  }
-  .section-head h2{
-    font-size:30px;
-  }
-  .section-head span{
-    font-size:14.5px;
-    color:var(--muted);
-    white-space:nowrap;
-  }
+    .outcome-grid, .service-grid, .study-grid, .training-grid, .mentor-grid, .insight-grid { display: grid; gap: 18px; }
+    .outcome-grid { grid-template-columns: repeat(5,1fr); }
+    .outcome { padding: 22px 18px; border-top: 3px solid var(--blue); background: #fafaf8; }
+    .outcome strong { display: block; margin-bottom: 8px; font-size: 15px; }
+    .outcome p { color: var(--muted); font-size: 14px; }
+    .service-grid { grid-template-columns: repeat(5,1fr); }
+    .card { background: var(--white); border: 1px solid var(--line); padding: 26px; }
+    .card h3 { margin: 10px 0 12px; }
+    .card p { color: var(--muted); font-size: 14.5px; }
+    .card-link { display: inline-block; margin-top: 18px; color: var(--blue); text-decoration: none; font-weight: 700; font-size: 14px; }
 
-  /* ---------- SUMMARY ---------- */
-  .summary p{
-    max-width:74ch;
-    font-size:18.5px;
-    color:#2B303A;
-    font-family:'Fraunces', serif;
-    font-weight:400;
-    font-optical-sizing:auto;
-    line-height:1.55;
-  }
+    .study-grid { grid-template-columns: repeat(2,1fr); }
+    .study { border: 1px solid var(--line); background: var(--white); }
+    .study-top { min-height: 238px; display: grid; grid-template-columns: 1fr 1fr; }
+    .study-copy { padding: 28px; }
+    .study-copy h3 { margin: 10px 0 12px; }
+    .study-copy p { color: var(--muted); font-size: 14px; }
+    .tag { display: inline-block; color: var(--blue); background: var(--blue-light); padding: 4px 8px; border-radius: 3px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
+    .diagram { margin: 18px; border: 1px solid #ccd5df; background: #f7f9fb; display: flex; align-items: center; justify-content: center; }
+    .diagram svg { width: 92%; height: auto; }
+    .study-details { padding: 20px 28px 26px; border-top: 1px solid var(--line); }
+    .study-details ul { margin: 12px 0 0; padding-left: 18px; color: var(--muted); font-size: 14px; }
 
-  /* ---------- SKILLS ---------- */
-  .skills-grid{
-    display:grid;
-    grid-template-columns:repeat(2, 1fr);
-    gap:36px 56px;
-  }
-  .skill-group h3{
-    font-size:18px;
-    margin-bottom:10px;
-    color:var(--ink);
-  }
-  .skill-group p{
-    margin:0;
-    color:#3A404B;
-    font-size:15.5px;
-    max-width:56ch;
-  }
-  @media (max-width:700px){ .skills-grid{grid-template-columns:1fr;} }
+    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .feature-panel { background: var(--navy); color: var(--white); padding: 38px; }
+    .feature-panel.light { background: #e8edf0; color: var(--ink); }
+    .feature-panel h3 { margin: 12px 0 16px; font-size: 28px; }
+    .feature-panel p { color: #c2cad5; }
+    .feature-panel.light p { color: var(--muted); }
+    .feature-panel ul { margin: 22px 0 26px; padding-left: 18px; }
 
-  /* ---------- EXPERIENCE TIMELINE ---------- */
-  .timeline{
-    position:relative;
-    margin-left:4px;
-  }
-  .timeline::before{
-    content:"";
-    position:absolute;
-    left:0;
-    top:6px;
-    bottom:6px;
-    width:1px;
-    background:var(--steel-soft);
-  }
-  .role{
-    position:relative;
-    padding-left:32px;
-    padding-bottom:48px;
-  }
-  .role:last-child{padding-bottom:0;}
-  .role::before{
-    content:"";
-    position:absolute;
-    left:-4px;
-    top:6px;
-    width:9px;
-    height:9px;
-    border-radius:50%;
-    background:var(--paper);
-    border:2px solid var(--steel);
-  }
-  .role-dates{
-    font-size:14px;
-    color:var(--steel);
-    font-weight:600;
-    margin-bottom:4px;
-  }
-  .role h3{
-    font-size:21px;
-    color:var(--ink);
-  }
-  .role .company{
-    font-family:'Inter', sans-serif;
-    font-weight:600;
-    font-size:16px;
-    color:var(--muted);
-    margin-top:2px;
-    margin-bottom:14px;
-  }
-  .role ul{
-    margin:0;
-    padding-left:18px;
-    color:#3A404B;
-    font-size:15.5px;
-  }
-  .role li{margin-bottom:8px;}
-  .role li:last-child{margin-bottom:0;}
+    .training-grid { grid-template-columns: repeat(3,1fr); }
+    .training-grid .card:nth-last-child(-n+2) { grid-column: span 1; }
+    .mentor-grid { grid-template-columns: repeat(2,1fr); }
+    .mentor-grid .card { display: grid; grid-template-columns: 100px 1fr; gap: 20px; }
+    .track-num { color: #aeb8c4; font-family: "Manrope"; font-size: 34px; }
 
-  .prior{
-    margin-top:52px;
-    padding-top:32px;
-    border-top:1px solid #D9DAD4;
-  }
-  .prior h3{
-    font-size:16px;
-    color:var(--muted);
-    font-family:'Inter', sans-serif;
-    font-weight:600;
-    margin-bottom:16px;
-  }
-  .prior-grid{
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:20px;
-  }
-  .prior-item .role-title{font-weight:600; font-size:15px; color:var(--ink-soft);}
-  .prior-item .role-org{font-size:14.5px; color:var(--muted);}
-  .prior-item .role-yr{font-size:13.5px; color:var(--steel); margin-top:2px;}
-  @media (max-width:760px){ .prior-grid{grid-template-columns:1fr 1fr;} }
+    .process { display: grid; grid-template-columns: repeat(6,1fr); gap: 8px; counter-reset: steps; }
+    .step { position: relative; padding: 22px 14px; background: var(--white); border: 1px solid var(--line); min-height: 150px; }
+    .step:before { counter-increment: steps; content: "0" counter(steps); color: var(--gold); font-weight: 700; font-size: 12px; }
+    .step h3 { margin: 22px 0 8px; font-size: 15px; }
+    .step p { color: var(--muted); font-size: 13px; }
 
-  /* ---------- EDUCATION / CERTS ---------- */
-  .grid-2{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:56px;
-  }
-  .grid-2 h3{font-size:18px; margin-bottom:14px; color:var(--ink);}
-  .grid-2 ul{margin:0; padding:0; list-style:none;}
-  .grid-2 li{
-    padding:12px 0;
-    border-top:1px solid #DEDFDA;
-    font-size:15.5px;
-    color:#3A404B;
-  }
-  .grid-2 li:first-child{border-top:none;}
-  @media (max-width:700px){ .grid-2{grid-template-columns:1fr; gap:36px;} }
+    .insight-grid { grid-template-columns: repeat(3,1fr); }
+    .insight { padding: 28px; background: var(--paper); border: 1px solid var(--line); }
+    .insight h3 { margin: 12px 0; }
+    .insight p { color: var(--muted); font-size: 14px; }
 
-  /* ---------- FOOTER ---------- */
-  footer{
-    background:var(--ink);
-    color:var(--paper-raised);
-    padding:72px 0 40px;
-  }
-  footer h2{
-    font-size:32px;
-    max-width:16ch;
-    margin-bottom:22px;
-  }
-  .footer-links{
-    display:flex;
-    flex-wrap:wrap;
-    gap:14px 40px;
-    font-size:16px;
-    margin-bottom:56px;
-  }
-  .footer-links a{
-    text-decoration:none;
-    border-bottom:1px solid rgba(255,255,255,0.25);
-    padding-bottom:2px;
-    transition:border-color .2s ease, color .2s ease;
-  }
-  .footer-links a:hover, .footer-links a:focus-visible{
-    border-color:var(--gold);
-    color:var(--gold);
-  }
-  .footer-bottom{
-    display:flex;
-    justify-content:space-between;
-    flex-wrap:wrap;
-    gap:10px;
-    font-size:13.5px;
-    color:var(--muted-on-ink);
-    border-top:1px solid rgba(255,255,255,0.12);
-    padding-top:22px;
-  }
+    .about-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 70px; align-items: start; }
+    .about-copy p { margin-bottom: 18px; color: #424b57; font-size: 17px; }
+    .credential-list { border-top: 1px solid var(--line); }
+    .credential { padding: 16px 0; border-bottom: 1px solid var(--line); }
+    .credential strong { display: block; }
+    .credential span { color: var(--muted); font-size: 13px; }
 
-  :focus-visible{ outline:2px solid var(--gold); outline-offset:2px; }
-</style>
+    .contact { background: var(--navy); color: var(--white); }
+    .contact-grid { display: grid; grid-template-columns: .75fr 1.25fr; gap: 70px; }
+    .contact-copy p { color: #bfc8d4; margin: 18px 0 28px; max-width: 420px; }
+    .contact-options { display: grid; gap: 10px; }
+    .contact-options a { color: #e8edf3; text-decoration: none; }
+    form { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    label { display: grid; gap: 6px; color: #dce2e9; font-size: 13px; }
+    label.full { grid-column: 1/-1; }
+    input, select, textarea { width: 100%; border: 1px solid #4b5665; border-radius: 3px; background: #151f2d; color: white; padding: 12px; font: inherit; }
+    textarea { min-height: 118px; resize: vertical; }
+    form .button { border: 0; cursor: pointer; }
+    .form-status { grid-column: 1/-1; color: #cbd4df; font-size: 13px; min-height: 20px; }
+
+    footer { background: #0b111a; color: #9da7b5; padding: 28px 0; font-size: 13px; }
+    .footer-grid { display:flex; justify-content:space-between; gap:20px; }
+
+    :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    @media (max-width: 980px) {
+      .nav-links { display: none; position: absolute; top: 70px; left: 0; right: 0; background: var(--navy); padding: 18px 28px; flex-direction: column; align-items: flex-start; }
+      .nav-links.open { display: flex; }
+      .nav-toggle { display: block; }
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero-copy { min-height: 540px; }
+      .hero-photo { min-height: 440px; }
+      .outcome-grid, .service-grid { grid-template-columns: repeat(2,1fr); }
+      .study-grid, .training-grid { grid-template-columns: 1fr; }
+      .process { grid-template-columns: repeat(3,1fr); }
+    }
+    @media (max-width: 700px) {
+      .container { padding-inline: 20px; }
+      .section { padding: 68px 0; }
+      .section-heading { display: block; }
+      .section-heading p { margin-top: 12px; }
+      .hero-copy { padding: 54px 20px; min-height: auto; }
+      .hero h1 { font-size: 43px; }
+      .hero-photo { min-height: 360px; }
+      .cred-grid { grid-template-columns: 1fr 1fr; }
+      .cred { border-top: 1px solid var(--line); }
+      .cred:nth-child(odd) { border-left: 0; }
+      .outcome-grid, .service-grid, .split, .mentor-grid, .insight-grid, .about-grid, .contact-grid { grid-template-columns: 1fr; }
+      .study-top { grid-template-columns: 1fr; }
+      .diagram { min-height: 220px; }
+      .mentor-grid .card { grid-template-columns: 70px 1fr; }
+      .process { grid-template-columns: 1fr 1fr; }
+      .contact-grid { gap: 36px; }
+      form { grid-template-columns: 1fr; }
+      label.full { grid-column: auto; }
+      .footer-grid { flex-direction: column; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"Amit K Kathare",
+    "url":"https://gleambyaa.in/",
+    "jobTitle":"Principal Cloud, Platform Engineering & AI Solutions Architect",
+    "address":{"@type":"PostalAddress","addressLocality":"Pune","addressRegion":"Maharashtra","addressCountry":"IN"},
+    "sameAs":["https://www.linkedin.com/in/amit-k-kathare/"]
+  }
+  </script>
 </head>
 <body>
-
-<header class="hero">
-  <div class="hero-text reveal">
-    <div class="hero-eyebrow">Pune, Maharashtra, India</div>
-    <h1>Amit K Kathare</h1>
-    <p class="hero-role">Engineering Lead — Enterprise Cloud &amp; Platform Architecture, GenAI &amp; Advanced Compute</p>
-    <p class="hero-summary">19+ years turning complex, regulated enterprise environments into resilient, cost-efficient platforms — and, more recently, into ground for enterprise-grade GenAI.</p>
-    <div class="hero-links">
-      <a href="mailto:amitkathare@gmail.com">amitkathare@gmail.com</a>
-      <a href="tel:+918421549305">+91 84215 49305</a>
-      <a href="https://www.linkedin.com/in/amit-k-kathare/" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
+  <div class="nav-wrap">
+    <nav class="container" aria-label="Primary navigation">
+      <a class="brand" href="#home">Amit K Kathare</a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="nav-links">
+        <a href="#services">Services</a>
+        <a href="#case-studies">Case Studies</a>
+        <a href="#training">Training</a>
+        <a href="#mentoring">Mentoring</a>
+        <a href="#insights">Insights</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
   </div>
-  <div class="hero-photo">
-    <img src="photo.jpg" alt="Portrait of Amit K Kathare">
-  </div>
-</header>
 
-<div class="stats">
-  <div class="wrap stats-grid">
-    <div class="stat">
-      <div class="num serif">19+</div>
-      <div class="label">years in enterprise platform engineering and cloud modernization</div>
-    </div>
-    <div class="stat">
-      <div class="num serif">99.9%</div>
-      <div class="label">availability sustained across mission-critical platforms</div>
-    </div>
-    <div class="stat">
-      <div class="num serif">35+</div>
-      <div class="label">enterprise applications migrated and modernized</div>
-    </div>
-    <div class="stat">
-      <div class="num serif">25–30%</div>
-      <div class="label">cloud infrastructure spend reduced through FinOps governance</div>
-    </div>
-  </div>
-</div>
-
-<section class="summary" id="summary">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Profile</h2>
-      <span>Engineering &amp; technology leadership</span>
-    </div>
-    <p>Amit leads enterprise platform engineering, cloud modernization, and multi-team delivery across complex, hybrid, and regulated environments. He sets technology strategy, builds high-performing engineering teams, and runs multi-year transformation programs with a close eye on governance, resilience, and compliance — while staying hands-on enough to advise C-suite stakeholders and shape architecture directly. His recent focus has shifted toward operationalizing GenAI, advanced compute platforms, and modern DevSecOps and SRE practice across global delivery teams.</p>
-  </div>
-</section>
-
-<section id="skills" style="background:var(--paper-raised); border-top:1px solid #DEDFDA; border-bottom:1px solid #DEDFDA;">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>What he works with</h2>
-      <span>Core capabilities</span>
-    </div>
-    <div class="skills-grid">
-      <div class="skill-group">
-        <h3>Engineering &amp; site leadership</h3>
-        <p>Multi-team delivery, operating model design, OKR and KPI governance, agile at scale, workforce planning, mentorship and talent scaling.</p>
-      </div>
-      <div class="skill-group">
-        <h3>Platform engineering &amp; advanced compute</h3>
-        <p>AWS, Azure, Kubernetes, HPC and accelerated compute, infrastructure as code (Terraform, AWS CDK), DevSecOps, SRE, observability.</p>
-      </div>
-      <div class="skill-group">
-        <h3>AI &amp; ML leadership</h3>
-        <p>Enterprise GenAI, AWS Bedrock, LangGraph, RAG, multi-agent AI systems, high-throughput compute platforms.</p>
-      </div>
-      <div class="skill-group">
-        <h3>Governance, risk &amp; control</h3>
-        <p>Audit readiness, cryptographic and security alignment, FinOps, disaster recovery, enterprise risk mitigation, vendor and budget governance.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="experience">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Experience</h2>
-      <span>2006 — Present</span>
-    </div>
-    <div class="timeline">
-      <div class="role">
-        <div class="role-dates">August 2025 — Present</div>
-        <h3>Senior Solution Architect</h3>
-        <div class="company">CitiusTech</div>
-        <ul>
-          <li>Leads enterprise technology strategy, platform architecture, and multi-team delivery aligned with the AWS Well-Architected Framework and strict control standards.</li>
-          <li>Directs discovery workshops and solution architecture for high-throughput GenAI, RAG, and agentic AI platforms, establishing reliable operating patterns for advanced compute workloads.</li>
-          <li>Serves as primary technical advisor to C-suite and executive stakeholders, driving portfolio prioritization, risk trade-offs, and governance across global delivery tracks.</li>
-          <li>Embeds DevSecOps, observability, and audit-ready governance across distributed engineering platforms.</li>
-        </ul>
-      </div>
-      <div class="role">
-        <div class="role-dates">December 2021 — August 2025</div>
-        <h3>Senior DevOps Engineer / Technical Lead</h3>
-        <div class="company">Capgemini</div>
-        <ul>
-          <li>Architected and managed large-scale enterprise cloud environments (AWS and Azure) powering mission-critical 24/7 business operations.</li>
-          <li>Led global engineering initiatives modernizing 15+ complex applications using Kubernetes, microservices, continuous delivery pipelines, and SRE frameworks.</li>
-          <li>Spearheaded site reliability, automated fault tolerance, and security-aligned control frameworks for operational readiness and strict audit compliance.</li>
-        </ul>
-      </div>
-      <div class="role">
-        <div class="role-dates">January 2015 — December 2021</div>
-        <h3>Senior Technical Consultant</h3>
-        <div class="company">Infosys</div>
-        <ul>
-          <li>Directed enterprise cloud transformation programs, automated infrastructure delivery, and security architecture strategy for global enterprise clients.</li>
-          <li>Managed cross-functional delivery teams across network security, identity management, encryption standards, and platform automation.</li>
-          <li>Partnered with Finance, Procurement, and Risk teams on capacity forecasting, vendor alignment, and budget management for strategic client accounts.</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="prior">
-      <h3>Earlier leadership progression</h3>
-      <div class="prior-grid">
-        <div class="prior-item">
-          <div class="role-title">Lead</div>
-          <div class="role-org">Tata Communications</div>
-          <div class="role-yr">2014 – 2015</div>
-        </div>
-        <div class="prior-item">
-          <div class="role-title">Senior Engineer</div>
-          <div class="role-org">Tata Teleservices</div>
-          <div class="role-yr">2009 – 2014</div>
-        </div>
-        <div class="prior-item">
-          <div class="role-title">Assistant Manager</div>
-          <div class="role-org">Idea Cellular</div>
-          <div class="role-yr">2007 – 2009</div>
-        </div>
-        <div class="prior-item">
-          <div class="role-title">Project Engineer</div>
-          <div class="role-org">Vodafone</div>
-          <div class="role-yr">2006 – 2007</div>
+  <main>
+    <header class="hero" id="home">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">Principal Architect · Pune, India</div>
+            <h1>Architecting enterprise platforms. Enabling AI-led innovation.</h1>
+            <p class="hero-lede">I help organizations modernize cloud platforms, build secure foundations and turn GenAI and agentic AI opportunities into practical, governed enterprise solutions.</p>
+            <div class="hero-actions">
+              <a class="button primary" href="#contact">Discuss a Project</a>
+              <a class="button secondary" href="#training">Explore Training &amp; Mentoring</a>
+            </div>
+            <div class="keywords" aria-label="Areas of expertise">
+              <span>AWS &amp; Azure</span><span>Platform Engineering</span><span>GenAI &amp; RAG</span><span>DevSecOps</span><span>Architecture Advisory</span>
+            </div>
+          </div>
+          <div class="hero-photo"><img src="photo.jpg" alt="Amit K Kathare"></div>
         </div>
       </div>
-    </div>
-  </div>
-</section>
+    </header>
 
-<section id="education" style="background:var(--paper-raised); border-top:1px solid #DEDFDA;">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Education &amp; certifications</h2>
-      <span>Credentials</span>
-    </div>
-    <div class="grid-2">
-      <div>
-        <h3>Education</h3>
-        <ul>
-          <li>PGDBA — Symbiosis Centre for Distance Learning</li>
-          <li>B.E. in Electronics and Communication Engineering</li>
-        </ul>
+    <aside class="credibility" aria-label="Professional profile">
+      <div class="container cred-grid">
+        <div class="cred"><strong>19+ years</strong><span>IT experience across enterprise technology</span></div>
+        <div class="cred"><strong>AWS &amp; Azure</strong><span>Cloud and enterprise architecture</span></div>
+        <div class="cred"><strong>Platform</strong><span>Kubernetes, IaC, DevSecOps and SRE</span></div>
+        <div class="cred"><strong>AI systems</strong><span>GenAI, RAG and agentic architectures</span></div>
       </div>
-      <div>
-        <h3>Certifications</h3>
-        <ul>
-          <li>Site Reliability Engineering (SRE) Foundation</li>
-          <li>AWS Certified Solutions Architect – Associate</li>
-          <li>AWS Certified Developer – Associate</li>
-          <li>Microsoft Azure Architect Technologies (AZ-303)</li>
-        </ul>
+    </aside>
+
+    <section class="section" id="outcomes">
+      <div class="container">
+        <div class="section-heading"><h2>What I help organizations achieve</h2><p>Architecture decisions grounded in business value, security, reliability, operating complexity and cost.</p></div>
+        <div class="outcome-grid">
+          <div class="outcome"><strong>Modernize</strong><p>Move applications and infrastructure toward resilient, cloud-ready patterns.</p></div>
+          <div class="outcome"><strong>Govern</strong><p>Establish landing zones, identity, policy and security controls.</p></div>
+          <div class="outcome"><strong>Accelerate</strong><p>Improve developer productivity through internal platforms and golden paths.</p></div>
+          <div class="outcome"><strong>Operationalize AI</strong><p>Build governed RAG and agent systems where they create clear value.</p></div>
+          <div class="outcome"><strong>Optimize</strong><p>Improve reliability, security and cloud cost visibility.</p></div>
+        </div>
       </div>
-    </div>
-  </div>
-</section>
+    </section>
 
-<footer id="contact">
-  <div class="wrap">
-    <h2>Let's talk about your platform.</h2>
-    <div class="footer-links">
-      <a href="mailto:amitkathare@gmail.com">amitkathare@gmail.com</a>
-      <a href="tel:+918421549305">+91 84215 49305</a>
-      <a href="https://www.linkedin.com/in/amit-k-kathare/" target="_blank" rel="noopener">linkedin.com/in/amit-k-kathare</a>
-    </div>
-    <div class="footer-bottom">
-      <span>Amit K Kathare — Pune, Maharashtra, India</span>
-      <span>&copy; <span id="year"></span></span>
-    </div>
-  </div>
-</footer>
+    <section class="section alt" id="services">
+      <div class="container">
+        <div class="section-heading"><h2>Consulting services</h2><p>Focused engagements for enterprise technology leaders, platform teams and delivery organizations.</p></div>
+        <div class="service-grid">
+          <article class="card"><span class="tag">Cloud</span><h3>Cloud Architecture &amp; Transformation</h3><p>AWS and Azure assessments, migration strategy, landing zones, hybrid architecture, resilience and Well-Architected reviews.</p><a class="card-link" href="#contact">Enquire →</a></article>
+          <article class="card"><span class="tag">Platform</span><h3>Platform Engineering &amp; DevSecOps</h3><p>IDP strategy, Kubernetes, Terraform, CI/CD, GitOps, policy-as-code, SRE and observability.</p><a class="card-link" href="#contact">Enquire →</a></article>
+          <article class="card"><span class="tag">AI</span><h3>GenAI &amp; Agentic AI Architecture</h3><p>Enterprise RAG, agent workflows, MCP integrations, model selection, evaluation, security and operational design.</p><a class="card-link" href="#contact">Enquire →</a></article>
+          <article class="card"><span class="tag">FinOps</span><h3>Cloud Cost Optimization</h3><p>Cost assessments, rightsizing, allocation, budgets, tagging strategy and architecture-level optimization.</p><a class="card-link" href="#contact">Enquire →</a></article>
+          <article class="card"><span class="tag">Advisory</span><h3>Architecture Advisory</h3><p>Design reviews, technology trade-offs, roadmaps, architecture governance and technical leadership support.</p><a class="card-link" href="#contact">Enquire →</a></article>
+        </div>
+      </div>
+    </section>
 
-<script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-</script>
+    <section class="section" id="case-studies">
+      <div class="container">
+        <div class="section-heading"><h2>Architecture case studies</h2><p>Reference-oriented designs and professional experience themes, clearly separated from confidential or production claims.</p></div>
+        <div class="study-grid">
+          <article class="study">
+            <div class="study-top">
+              <div class="study-copy"><span class="tag">Reference architecture</span><h3>Enterprise AWS Landing Zone</h3><p>A multi-account foundation for governance, networking, security and centralized operations.</p></div>
+              <div class="diagram" aria-label="AWS landing zone diagram">
+                <svg viewBox="0 0 300 190" role="img" aria-label="Management, security, shared services and application accounts"><g fill="none" stroke="#315f85" stroke-width="2"><rect x="95" y="10" width="110" height="32" rx="4"/><rect x="15" y="75" width="80" height="44" rx="4"/><rect x="110" y="75" width="80" height="44" rx="4"/><rect x="205" y="75" width="80" height="44" rx="4"/><rect x="110" y="145" width="80" height="32" rx="4"/></g><g fill="#315f85" font-size="10" text-anchor="middle" font-family="sans-serif"><text x="150" y="30">Management</text><text x="55" y="93">Security</text><text x="150" y="93">Shared services</text><text x="245" y="93">Workloads</text><text x="150" y="165">Guardrails</text></g><g stroke="#9aa9b8" stroke-width="1"><path d="M150 42V75"/><path d="M55 119v20h95"/><path d="M150 119v26"/><path d="M245 119v20h-95"/></g></svg>
+              </div>
+            </div>
+            <div class="study-details"><strong>Key design themes</strong><ul><li>Control Tower-style accounts and organizational units</li><li>Service Control Policies and cross-account access</li><li>Centralized logging, monitoring and network transit</li></ul></div>
+          </article>
+          <article class="study">
+            <div class="study-top">
+              <div class="study-copy"><span class="tag">Professional experience theme</span><h3>Enterprise GenAI &amp; RAG Platform</h3><p>A governed knowledge assistant pattern for enterprise documents and approved AI tools.</p></div>
+              <div class="diagram" aria-label="RAG platform diagram">
+                <svg viewBox="0 0 300 190" role="img" aria-label="Documents to ingestion, retrieval, model and controls"><g fill="none" stroke="#315f85" stroke-width="2"><rect x="10" y="75" width="58" height="40" rx="4"/><rect x="92" y="75" width="58" height="40" rx="4"/><rect x="174" y="75" width="58" height="40" rx="4"/><rect x="256" y="75" width="36" height="40" rx="4"/><rect x="92" y="20" width="58" height="32" rx="4"/></g><g fill="#315f85" font-size="9" text-anchor="middle" font-family="sans-serif"><text x="39" y="99">Sources</text><text x="121" y="99">Ingestion</text><text x="203" y="99">Retrieval</text><text x="274" y="99">LLM</text><text x="121" y="40">Vector index</text></g><g stroke="#9aa9b8" stroke-width="1"><path d="M68 95h24M150 95h24M232 95h24M121 52v23"/></g></svg>
+              </div>
+            </div>
+            <div class="study-details"><strong>Key design themes</strong><ul><li>Ingestion, embeddings, reranking and context construction</li><li>Evaluation, access control and AI observability</li><li>Human approvals and secure MCP tool boundaries</li></ul></div>
+          </article>
+        </div>
+      </div>
+    </section>
 
+    <section class="section alt" id="training">
+      <div class="container">
+        <div class="section-heading"><h2>Corporate training</h2><p>Configurable workshops and instructor-led programs for architecture, engineering and leadership teams.</p></div>
+        <div class="training-grid">
+          <article class="card"><span class="tag">Workshop</span><h3>AWS Solution Architecture</h3><p>Architecture fundamentals, Well-Architected patterns, landing zones, IAM, resilience and cost-aware design exercises.</p><a class="card-link" href="#contact">Request training →</a></article>
+          <article class="card"><span class="tag">Workshop</span><h3>Azure Cloud Architecture</h3><p>Identity, networking, management groups, Azure Landing Zones, policy, resilience and hybrid architecture.</p><a class="card-link" href="#contact">Request training →</a></article>
+          <article class="card"><span class="tag">Technical program</span><h3>GenAI &amp; RAG Architecture</h3><p>LLM selection, ingestion, embeddings, retrieval, reranking, evaluation, governance and production operations.</p><a class="card-link" href="#contact">Request training →</a></article>
+          <article class="card"><span class="tag">Hands-on lab</span><h3>Agentic AI &amp; MCP</h3><p>Agent workflows, tool calling, MCP concepts, permissions, human approvals and operational readiness.</p><a class="card-link" href="#contact">Request training →</a></article>
+          <article class="card"><span class="tag">Team enablement</span><h3>Platform Engineering &amp; DevSecOps</h3><p>Kubernetes, Terraform, CI/CD, GitOps, golden paths, policy-as-code, SRE and observability.</p><a class="card-link" href="#contact">Request training →</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="mentoring">
+      <div class="container">
+        <div class="section-heading"><h2>Technical mentoring</h2><p>Practical, experience-led guidance for individuals and small groups. Roadmaps are agreed before learning begins.</p></div>
+        <div class="mentor-grid">
+          <article class="card"><div class="track-num">01</div><div><h3>Cloud Architecture</h3><p>AWS and Azure patterns, landing zones, governance, architecture reviews and scenario-based learning.</p></div></article>
+          <article class="card"><div class="track-num">02</div><div><h3>GenAI &amp; Agentic AI</h3><p>LLM and RAG fundamentals, MCP integration, project development and production architecture.</p></div></article>
+          <article class="card"><div class="track-num">03</div><div><h3>DevOps &amp; Platform Engineering</h3><p>Terraform, Kubernetes, CI/CD, DevSecOps, internal platforms and SRE practice.</p></div></article>
+          <article class="card"><div class="track-num">04</div><div><h3>Solution Architecture &amp; Leadership</h3><p>Requirements discovery, trade-offs, technical documentation, presentations and stakeholder communication.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="process">
+      <div class="container">
+        <div class="section-heading"><h2>Engagement process</h2><p>A clear path from initial context to implementation or advisory and knowledge transfer.</p></div>
+        <div class="process">
+          <div class="step"><h3>Discovery</h3><p>Clarify objectives and constraints.</p></div>
+          <div class="step"><h3>Assessment</h3><p>Review architecture, delivery and risk.</p></div>
+          <div class="step"><h3>Options</h3><p>Compare approaches and trade-offs.</p></div>
+          <div class="step"><h3>Proposal</h3><p>Define scope and success criteria.</p></div>
+          <div class="step"><h3>Delivery</h3><p>Implement or provide focused advisory.</p></div>
+          <div class="step"><h3>Transfer</h3><p>Document, demonstrate and enable teams.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="insights">
+      <div class="container">
+        <div class="section-heading"><h2>Technical insights</h2><p>Original notes on enterprise architecture, AI systems and platform engineering.</p></div>
+        <div class="insight-grid">
+          <article class="insight"><span class="tag">Cloud</span><h3>AWS Landing Zone design considerations</h3><p>Governance boundaries, account strategy, network reachability and operational ownership.</p></article>
+          <article class="insight"><span class="tag">GenAI</span><h3>RAG versus fine-tuning</h3><p>A decision framework based on knowledge freshness, domain behavior and operational constraints.</p></article>
+          <article class="insight"><span class="tag">Agents</span><h3>MCP security and integration patterns</h3><p>Tool permissions, authorization, human approval and auditability for agent workflows.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-copy">
+            <div class="eyebrow">About</div>
+            <h2 style="margin:14px 0 24px">Architecture shaped by the business problem.</h2>
+            <p>My approach starts by understanding the outcome, constraints and operating environment. I evaluate practical technology options and recommend an architecture based on business value, security, scalability, reliability, operational complexity and cost.</p>
+            <p>My experience spans enterprise cloud modernization, platform engineering, DevSecOps, SRE, advanced compute and recent work with enterprise GenAI and RAG architectures.</p>
+          </div>
+          <aside>
+            <div class="credential-list">
+              <div class="credential"><strong>Education</strong><span>PGDBA — Symbiosis Centre for Distance Learning</span></div>
+              <div class="credential"><strong>Education</strong><span>B.E. Electronics and Communication Engineering</span></div>
+              <div class="credential"><strong>Certification</strong><span>Site Reliability Engineering Foundation</span></div>
+              <div class="credential"><strong>Certification</strong><span>AWS Certified Solutions Architect – Associate</span></div>
+              <div class="credential"><strong>Certification</strong><span>AWS Certified Developer – Associate</span></div>
+              <div class="credential"><strong>Certification</strong><span>Microsoft Azure Architect Technologies (AZ-303)</span></div>
+              <div class="credential"><strong>Professional profile</strong><a href="https://www.linkedin.com/in/amit-k-kathare/" target="_blank" rel="noopener">LinkedIn</a></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <div class="eyebrow">Start a conversation</div>
+          <h2 style="margin-top:14px">Discuss your consulting, training or mentoring need.</h2>
+          <p>Share the context, scope and preferred timeframe. The form prepares an email in your own mail application.</p>
+          <div class="contact-options">
+            <a href="mailto:amitkathare@gmail.com">✉ amitkathare@gmail.com</a>
+            <a href="tel:+918421549305">☎ +91 84215 49305</a>
+            <a href="https://www.linkedin.com/in/amit-k-kathare/" target="_blank" rel="noopener">in LinkedIn profile</a>
+          </div>
+        </div>
+        <form id="enquiry-form">
+          <label>Name<input name="name" required autocomplete="name"></label>
+          <label>Business email<input name="email" type="email" required autocomplete="email"></label>
+          <label>Organization<input name="organization" autocomplete="organization"></label>
+          <label>Country / region<input name="region" autocomplete="country-name"></label>
+          <label class="full">Enquiry type<select name="type" required><option value="">Select an option</option><option>Cloud architecture consulting</option><option>Cloud migration & modernization</option><option>GenAI & agentic AI</option><option>Platform engineering & DevSecOps</option><option>FinOps & optimization</option><option>Architecture advisory</option><option>Corporate training</option><option>Technical mentoring</option><option>Other</option></select></label>
+          <label class="full">Requirement<textarea name="message" required></textarea></label>
+          <label>Preferred timeframe<input name="timeframe" placeholder="For example: next quarter"></label>
+          <label>Preferred contact<select name="contact"><option>Email</option><option>Phone</option><option>LinkedIn</option></select></label>
+          <button class="button primary" type="submit">Prepare Email</button>
+          <div class="form-status" id="form-status" role="status"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid"><span>© 2027 Amit K Kathare</span><span>Pune, Maharashtra, India</span></div>
+  </footer>
+  <script>
+    const toggle = document.querySelector(".nav-toggle");
+    const links = document.querySelector(".nav-links");
+    toggle.addEventListener("click", () => {
+      const open = links.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", String(open));
+    });
+    links.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      links.classList.remove("open");
+      toggle.setAttribute("aria-expanded", "false");
+    }));
+    document.getElementById("enquiry-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      const form = event.currentTarget;
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+      const data = new FormData(form);
+      const subject = encodeURIComponent("Website enquiry: " + data.get("type"));
+      const body = encodeURIComponent([
+        "Name: " + data.get("name"),
+        "Business email: " + data.get("email"),
+        "Organization: " + data.get("organization"),
+        "Country / region: " + data.get("region"),
+        "Enquiry type: " + data.get("type"),
+        "Preferred timeframe: " + data.get("timeframe"),
+        "Preferred contact: " + data.get("contact"),
+        "",
+        "Requirement:",
+        data.get("message")
+      ].join("\n"));
+      document.getElementById("form-status").textContent = "Opening your email application…";
+      window.location.href = "mailto:amitkathare@gmail.com?subject=" + subject + "&body=" + body;
+    });
+  </script>
 </body>
 </html>
