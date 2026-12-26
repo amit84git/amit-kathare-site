@@ -131,6 +131,8 @@
     .credential { padding: 16px 0; border-bottom: 1px solid var(--line); }
     .credential strong { display: block; }
     .credential span { color: var(--muted); font-size: 13px; }
+    .credential ul { margin: 6px 0 0; padding-left: 18px; color: var(--muted); font-size: 13px; }
+    .credential li + li { margin-top: 4px; }
 
     .contact { background: var(--navy); color: var(--white); }
     .contact-grid { display: grid; grid-template-columns: .75fr 1.25fr; gap: 70px; }
@@ -356,10 +358,15 @@
             <div class="credential-list">
               <div class="credential"><strong>Education</strong><span>PGDBA — Symbiosis Centre for Distance Learning</span></div>
               <div class="credential"><strong>Education</strong><span>B.E. Electronics and Communication Engineering</span></div>
-              <div class="credential"><strong>Certification</strong><span>Site Reliability Engineering Foundation</span></div>
-              <div class="credential"><strong>Certification</strong><span>AWS Certified Solutions Architect – Associate</span></div>
-              <div class="credential"><strong>Certification</strong><span>AWS Certified Developer – Associate</span></div>
-              <div class="credential"><strong>Certification</strong><span>Microsoft Azure Architect Technologies (AZ-303)</span></div>
+              <div class="credential">
+                <strong>Certification</strong>
+                <ul>
+                  <li>Site Reliability Engineering Foundation</li>
+                  <li>AWS Certified Solutions Architect – Associate</li>
+                  <li>AWS Certified Developer – Associate</li>
+                  <li>Microsoft Azure Architect Technologies (AZ-303)</li>
+                </ul>
+              </div>
               <div class="credential"><strong>Professional profile</strong><a href="https://www.linkedin.com/in/amit-k-kathare/" target="_blank" rel="noopener">LinkedIn</a></div>
             </div>
           </aside>
